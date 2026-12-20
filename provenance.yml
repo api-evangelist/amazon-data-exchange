@@ -9,44 +9,44 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   arazzo/amazon-data-exchange-auto-export-on-publish-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-data-exchange-browse-data-set-revisions-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-data-exchange-cancel-running-job-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-data-exchange-delete-draft-revision-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-data-exchange-export-entitled-data-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-data-exchange-export-revision-to-s3-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-data-exchange-import-asset-from-signed-url-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-data-exchange-inspect-revision-assets-workflow.yml:
     method: derived
     evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
   arazzo/amazon-data-exchange-publish-data-set-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-data-exchange-rename-revision-asset-workflow.yml:
     method: derived
     evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
   arazzo/amazon-data-exchange-tag-new-data-set-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-data-exchange-untag-resource-workflow.yml:
     method: derived
     evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
   arazzo/amazon-data-exchange-update-data-set-metadata-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-data-exchange-update-event-action-destination-workflow.yml:
     method: derived
     evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
@@ -204,59 +204,59 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-data-exchange-accept-data-grant-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-data-exchange-create-data-grant-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-data-exchange-create-data-grant-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-data-exchange-create-data-set-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-data-exchange-create-data-set-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-data-exchange-delete-data-grant-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-data-exchange-get-data-grant-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-data-exchange-get-data-set-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-data-exchange-get-received-data-grant-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-data-exchange-list-data-grants-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-data-exchange-list-data-grants-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-data-exchange-list-data-sets-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-data-exchange-list-data-sets-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-data-exchange-revoke-revision-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-data-exchange-revoke-revision-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-data-exchange-send-api-asset-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-data-exchange-send-data-set-notification-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-data-exchange-update-data-set-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/asset-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -395,6 +395,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -459,6 +462,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/amazon-data-exchange-lifecycle.yml:
